@@ -101,7 +101,7 @@ export const landingHighlights = [
         "title": "Robotics Competition — second place",
         "date": "2026",
         "link": "/featured#robotics-2026",
-        "thumbnail": "/images/stories/pictures-14.webp",
+        "thumbnail": "/images/stories/grc-2026-xplore-league.webp",
         "position": "center"
     }
 ]

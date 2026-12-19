@@ -101,7 +101,7 @@ export default function FeaturedPage() {
             </CollapsibleSection>
             <CollapsibleSection id="robotics-2026" title="Robotics Competition 2026" summaryDescription="2nd place" className="py-8" contentClassName="mt-6 pb-0">
                 <p className="mb-6 max-w-3xl leading-7 text-ink">My team finished in second place in 2026.</p>
-                <LightboxGallery images={robotics2026Photos} />
+                <LightboxGallery images={robotics2026Photos} postUrl="https://www.instagram.com/xploreleague/p/Dg7cb7ujcAk/?img_index=1" sourceLabel="Photo source: Xplore League" />
             </CollapsibleSection>
             <CollapsibleSection id="galaxy-science-fair" title="Science & Makers’ Fair — Galaxy International School (2025)" className="py-8" contentClassName="mt-4 pb-0">
                 <p className="mb-6 max-w-3xl leading-7 text-ink">I represented Lancaster University Ghana as a judge at Galaxy International School’s Science &amp; Makers’ Fair and STEAM Competition 2025.</p>
