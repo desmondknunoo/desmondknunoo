@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { LightboxGallery } from '@/components/lightbox-gallery'
-import { etcOpeningPhotos, roboticsRecognitionPhotos, galaxyPhotos } from '@/lib/story-images'
+import { etcOpeningPhotos, robotics2024Photos, robotics2026Photos, galaxyPhotos } from '@/lib/story-images'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { CollapsibleSection } from '@/components/collapsible-section'
@@ -95,8 +95,13 @@ export default function FeaturedPage() {
                 </Link>
             </CollapsibleSection>
             </div>
-            <CollapsibleSection id="robotics-competitions" title="Robotics competitions and recognition" summaryDescription="2024–2025 highlights" className="py-8" contentClassName="mt-6 pb-0">
-                <LightboxGallery images={roboticsRecognitionPhotos} />
+            <CollapsibleSection id="robotics-competitions" title="Ghana Robotics Competition 2024" summaryDescription="1st place · Stars League" className="py-8" contentClassName="mt-6 pb-0">
+                <p className="mb-6 max-w-3xl leading-7 text-ink">My team, Cyber Squad, won first place in the Stars League at the 2024 Ghana Robotics Competition.</p>
+                <LightboxGallery images={robotics2024Photos} />
+            </CollapsibleSection>
+            <CollapsibleSection id="robotics-2026" title="Robotics Competition 2026" summaryDescription="2nd place" className="py-8" contentClassName="mt-6 pb-0">
+                <p className="mb-6 max-w-3xl leading-7 text-ink">My team finished in second place in 2026.</p>
+                <LightboxGallery images={robotics2026Photos} />
             </CollapsibleSection>
             <CollapsibleSection id="galaxy-science-fair" title="Science & Makers’ Fair — Galaxy International School (2025)" className="py-8" contentClassName="mt-4 pb-0">
                 <p className="mb-6 max-w-3xl leading-7 text-ink">I represented Lancaster University Ghana as a judge at Galaxy International School’s Science &amp; Makers’ Fair and STEAM Competition 2025.</p>

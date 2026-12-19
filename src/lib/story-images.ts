@@ -151,32 +151,14 @@ export const galaxyPhotos: StoryImage[] = [
     }
 ]
 
-export const roboticsRecognitionPhotos: StoryImage[] = [
-    {
-        "src": "/images/stories/pictures-10.webp",
-        "alt": "GRC — team and trophies",
-        "fit": "contain"
-    },
-    {
-        "src": "/images/stories/pictures-11.webp",
-        "alt": "GRC — award presentation",
-        "fit": "contain"
-    },
-    {
-        "src": "/images/stories/pictures-14.webp",
-        "alt": "Robotics — medal-winning team",
-        "fit": "contain"
-    },
-    {
-        "src": "/images/stories/pictures-15.webp",
-        "alt": "Robotics — team celebration",
-        "fit": "contain"
-    },
-    {
-        "src": "/images/stories/etc-10.webp",
-        "alt": "GRC 2025 — Rising Star Award",
-        "fit": "contain"
-    }
+export const robotics2024Photos: StoryImage[] = [
+    { src: "/images/stories/pictures-10.webp", alt: "Cyber Squad in orange shirts with the 2024 Stars League trophy", fit: "contain" },
+    { src: "/images/stories/pictures-11.webp", alt: "Cyber Squad receiving its first-place award in 2024", fit: "contain" },
+]
+
+export const robotics2026Photos: StoryImage[] = [
+    { src: "/images/stories/pictures-14.webp", alt: "The 2026 robotics team in blue shirts with their medals and trophies", fit: "contain" },
+    { src: "/images/stories/pictures-15.webp", alt: "The 2026 robotics team celebrating with their awards", fit: "contain" },
 ]
 
 export const roboticsTrainingPhotos: StoryImage[] = [

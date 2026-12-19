@@ -56,8 +56,8 @@ export const landingHighlights = [
         "position": "center"
     },
     {
-        "title": "Robotics — team and trophies",
-        "date": null,
+        "title": "Ghana Robotics Competition — first place",
+        "date": "2024",
         "link": "/featured#robotics-competitions",
         "thumbnail": "/images/stories/pictures-10.webp",
         "position": "center"
@@ -98,16 +98,9 @@ export const landingHighlights = [
         "position": "center"
     },
     {
-        "title": "GRC — Rising Star Award",
-        "date": "2025",
-        "link": "/featured#robotics-competitions",
-        "thumbnail": "/images/stories/etc-10.webp",
-        "position": "center 30%"
-    },
-    {
-        "title": "Robotics — medal-winning team",
-        "date": null,
-        "link": "/featured#robotics-competitions",
+        "title": "Robotics Competition — second place",
+        "date": "2026",
+        "link": "/featured#robotics-2026",
         "thumbnail": "/images/stories/pictures-14.webp",
         "position": "center"
     }
