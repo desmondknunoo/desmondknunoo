@@ -291,11 +291,41 @@ const expertise = [
 ];
 
 const achievements = [
-    "Coached a student team to first place in the Stars League at the 2024 Ghana Robotics Competition with a Raspberry Pi Pico-powered HoleyBot.",
-    "Contributed to Antrak Express’s delivery management software suite and developed InnoCode for programming local microcontrollers (2026).",
-    "Built Abakosem Puzzle, a Ghana history puzzle game in Flutter with a React and Supabase admin platform (2026 rebuild).",
-    "Developed and contributed to software through Achendo, including Squeeze and Keyring (2026).",
-    "Contributed to InnoKit, a robotics learning kit (2025).",
+    {
+        text: "Co-authored a 2026 study of Lancaster University Ghana’s Emerging Technologies Centre as a community of practice, published in the Proceedings of the Lancaster University Education Conference.",
+        href: "/publications#paper",
+        label: "View the publication",
+    },
+    {
+        text: "My team placed second in the Stars League at the 2026 Ghana Robotics Competition.",
+        href: "/featured#robotics-2026",
+        label: "View the 2026 result",
+    },
+    {
+        text: "Trained Lancaster University Ghana’s Team Ségulla for the 2025 Ghana Robotics Competition. In their debut, the students reached the overall semifinals and won the Engineers League Rising Star Award.",
+        href: "/featured#robotics-2025",
+        label: "View the Rising Star Award",
+    },
+    {
+        text: "Coached Cyber Squad to first place in the Stars League at the 2024 Ghana Robotics Competition with a Raspberry Pi Pico-powered HoleyBot.",
+        href: "/featured#robotics-competitions",
+        label: "View the 2024 result",
+    },
+    {
+        text: "Presented five free STEMBOTIKS tools for machine learning, 3D design, simulation, guided lessons and block-based coding at the Volta Tech & Innovation Summit 2026.",
+        href: "/featured#vtis-2026",
+        label: "Explore the summit presentation",
+    },
+    {
+        text: "Taught in Lancaster University Ghana’s 2026 Emerging Technologies Bootcamp with Stanbic Bank Ghana. Thirty senior high school students completed nine capstone projects over eight weeks.",
+        href: "/trainings#emerging-technologies-bootcamp-2026",
+        label: "View the bootcamp",
+    },
+    {
+        text: "Developed InnoCode at Innova Labs Ltd., a block-based programming environment that helps learners write C++ programs for locally manufactured robotics kits and test them in a simulator.",
+        href: "/projects#innocode",
+        label: "Explore InnoCode",
+    },
 ];
 
 const collaborators =
@@ -445,8 +475,9 @@ export default function AboutPage() {
                 </CollapsibleSection>
 
                 <CollapsibleSection
+                    id="notable-achievements"
                     title="Notable achievements"
-                    summaryDescription="Selected outcomes from software, robotics, and open-source work."
+                    summaryDescription="Research, robotics competition results, STEM teaching and software."
                     className="py-12 lg:py-16"
                     summaryClassName="py-0 lg:grid lg:grid-cols-[14rem_1fr] lg:gap-16"
                     titleClassName="font-display text-[13px] uppercase tracking-[0.22em] text-ink"
@@ -454,8 +485,15 @@ export default function AboutPage() {
                 >
                     <ul className="max-w-3xl divide-y divide-rule">
                         {achievements.map((achievement) => (
-                            <li key={achievement} className="py-5 first:pt-0">
-                                <p className="text-sm leading-6 text-ink">{achievement}</p>
+                            <li key={achievement.label} className="py-5 first:pt-0">
+                                <p className="text-sm leading-6 text-ink">{achievement.text}</p>
+                                <Link
+                                    href={achievement.href}
+                                    className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm text-ink underline decoration-ink/40 underline-offset-4 hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                                >
+                                    {achievement.label}
+                                    <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                                </Link>
                             </li>
                         ))}
                     </ul>
