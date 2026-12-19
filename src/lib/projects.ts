@@ -16,9 +16,166 @@ export const portfolioProjects: PortfolioProject[] = [
         title: "LUG Cobot Studio",
         date: "2026",
         role: "Software development",
-        description: "Software for experimenting with a myCobot robotic arm at Lancaster University Ghana. Example workflows use camera-based colour recognition to pick up cubes and sort them into bins.",
-        tags: "Robotics • Computer Vision • Software Development",
-        links: [],
+        description: "A robotics programming platform for desktop collaborative arms at Lancaster University Ghana. It supports block-based and Python programming, simulation, and vision-guided sorting with grasp verification, retries and camera-to-robot calibration.",
+        tags: "Python • OpenCV • ArUco • Robotics • Visual Programming",
+        links: [{ label: "Source code on GitHub", url: "https://github.com/desmondknunoo/LUG_Cobot_Studio" }],
+    },
+    {
+        "id": "nephlim",
+        "title": "Nephlim",
+        "date": "2026",
+        "role": "Personal project",
+        "description": "A desktop assistant for macOS that responds to voice commands and can interact with applications. It supports wake-word detection, spoken replies, and confirmations before selected actions.",
+        "tags": "Rust • Swift • Speech Recognition • macOS Accessibility",
+        "links": [
+            {
+                "label": "Source code on GitHub",
+                "url": "https://github.com/desmondknunoo/Nephlim"
+            }
+        ]
+    },
+    {
+        "id": "alkebulan",
+        "title": "Alkebulan",
+        "date": "2026",
+        "role": "Game prototype",
+        "description": "A 3D adventure game prototype set in Africa’s Rift Valley. Players explore, track wildlife, craft items and complete quests. The prototype supports first- and third-person views and a browser-playable WebGL build.",
+        "tags": "Unity 6 • C# • Blender • WebGL",
+        "links": []
+    },
+    {
+        "id": "super-opencode",
+        "title": "Super OpenCode",
+        "date": "2026",
+        "role": "Software development",
+        "description": "A cross-platform desktop coding workspace that connects cloud and local AI models. It supports parallel project sessions, task queues, a terminal, file management and Git change tracking.",
+        "tags": "Rust • OpenCode • OpenRouter • GitHub Actions",
+        "links": [
+            {
+                "label": "Source code on GitHub",
+                "url": "https://github.com/desmondknunoo/super-opencode"
+            }
+        ]
+    },
+    {
+        "id": "innolearn",
+        "title": "InnoLearn",
+        "date": "2026",
+        "role": "Software development at Innova Labs Ltd.",
+        "description": "An interactive STEM learning platform with robotics lessons, virtual labs and classroom tools. Teachers can assign work, run quizzes and track progress, while students can practise with simulations and circuit-building exercises.",
+        "tags": "Next.js • TypeScript • Supabase • Godot • STEM Education",
+        "links": [
+            {
+                "label": "Open InnoLearn",
+                "url": "https://learn.stembotiks.com"
+            }
+        ]
+    },
+    {
+        "id": "stembotiks",
+        "title": "STEMBOTIKS",
+        "date": "2026",
+        "role": "Software development at Innova Labs Ltd.",
+        "description": "A website for STEM programmes, robotics kits and training, with a software distribution portal for tools including InnoCode, InnoCAD and InnoControl.",
+        "tags": "Next.js • TypeScript • STEM Education • Software Distribution",
+        "links": [
+            {
+                "label": "Visit STEMBOTIKS",
+                "url": "https://stembotiks.com"
+            },
+            {
+                "label": "Downloads on GitHub",
+                "url": "https://github.com/desmondknunoo/stembotiks-downloads"
+            }
+        ],
+        "image": "/logos/stembotiks.png",
+        "imageFit": "contain"
+    },
+    {
+        "id": "innova-labs-website",
+        "title": "Innova Labs Corporate Website",
+        "date": "2026",
+        "role": "Software development at Innova Labs Ltd.",
+        "description": "The Innova Labs corporate site showcases technology services, educational initiatives and training programmes. It includes service pages, an insights section and reusable responsive components.",
+        "tags": "Next.js • React • TypeScript • Tailwind CSS",
+        "links": [
+            {
+                "label": "Visit Innova Labs",
+                "url": "https://theinnovalabs.com"
+            }
+        ],
+        "image": "/logos/innova-labs.png",
+        "imageFit": "contain"
+    },
+    {
+        "id": "automatic-water-dispenser",
+        "title": "Automatic Water Dispenser",
+        "date": "2023",
+        "role": "Student build after my STEMR Tech Labs training",
+        "description": "Students at Sraha AdMa Basic School built a contactless dispenser. An infrared sensor detects a hand or cup and a servo opens the tap. An LED indicates when it is dispensing.",
+        "tags": "STEM Education • Arduino Uno • PictoBlox",
+        "links": [
+            {
+                "label": "View student demonstration",
+                "url": "https://x.com/desmondknunoo/status/1787219874860736938"
+            }
+        ]
+    },
+    {
+        "id": "smart-dryline",
+        "title": "Smart Dryline",
+        "date": "2023",
+        "role": "Student build after my STEMR Tech Labs training",
+        "description": "Students from Adenta Community School built a model clothesline that retracts under cover when its rain sensor detects water. Stepper motors move the line and an LCD displays its status.",
+        "tags": "STEM Education • Arduino Uno • PictoBlox",
+        "links": [
+            {
+                "label": "View student demonstration",
+                "url": "https://x.com/desmondknunoo/status/1787220622461833368"
+            }
+        ]
+    },
+    {
+        "id": "smart-watering-system",
+        "title": "Smart Watering System",
+        "date": "2023",
+        "role": "Student build after my STEMR Tech Labs training",
+        "description": "A Mercy Islamic JHS student built an irrigation prototype that uses a soil moisture sensor. When the soil becomes too dry, a relay switches on a pump to water the plant.",
+        "tags": "STEM Education • Arduino Uno • PictoBlox",
+        "links": [
+            {
+                "label": "View student demonstration",
+                "url": "https://x.com/desmondknunoo/status/1787220915878572095"
+            }
+        ]
+    },
+    {
+        "id": "obstacle-avoidance-boat",
+        "title": "Obstacle Avoidance Boat",
+        "date": "2023",
+        "role": "Student build after my STEMR Tech Labs training",
+        "description": "Students prototyped an autonomous boat using a plastic bottle hull. A forward-facing ultrasonic sensor measures distance so the controller can respond to obstacles.",
+        "tags": "STEM Education • Arduino Uno • PictoBlox",
+        "links": [
+            {
+                "label": "View student demonstration",
+                "url": "https://x.com/desmondknunoo/status/1787221051832758441"
+            }
+        ]
+    },
+    {
+        "id": "smart-trash-can",
+        "title": "Smart Trash Can",
+        "date": "2023",
+        "role": "Student build after my STEMR Tech Labs training",
+        "description": "Students built two versions of a hands-free bin. An ultrasonic sensor detects an approaching hand and a servo lifts the lid.",
+        "tags": "STEM Education • Arduino Uno • PictoBlox",
+        "links": [
+            {
+                "label": "View student demonstration",
+                "url": "https://x.com/desmondknunoo/status/1787221156027568494"
+            }
+        ]
     },
     {
         "id": "mining-reports",
@@ -35,11 +192,11 @@ export const portfolioProjects: PortfolioProject[] = [
         "title": "InnoCode",
         "date": "2026",
         "role": "Software development",
-        "description": "Developed cross-platform block-based coding software for programming local microcontrollers.",
-        "tags": "SOFTWARE • EDUCATION • MICROCONTROLLERS",
+        "description": "A web and desktop block-based programming environment for robotics and embedded systems. It generates C++ from visual blocks, supports USB firmware uploads, and lets learners test programs in the InnoCode Simulator.",
+        "tags": "TypeScript • React • Electron • C++ • Arduino",
         "image": "/logos/innocode.png",
         "imageFit": "contain",
-        "links": [{"label": "Try block-based coding", "url": "https://code.stembotiks.com"}]
+        "links": [{"label": "Try block-based coding", "url": "https://code.stembotiks.com"}, {"label": "Documentation on GitHub", "url": "https://github.com/desmondknunoo/innocode-documentation"}]
     },
     {
         "id": "innoml",
@@ -172,8 +329,8 @@ export const portfolioProjects: PortfolioProject[] = [
         "title": "Squeeze",
         "date": "2026",
         "role": "Software work through Achendo",
-        "description": "A macOS app for local video compression, with drag-and-drop input and compression presets. Videos are processed on the device without uploads or accounts.",
-        "tags": "Software Development • UI Design",
+        "description": "A native macOS app for on-device video compression. It combines SwiftUI, FFmpeg and Apple VideoToolbox for drag-and-drop encoding, configurable quality and resolution, HDR tone mapping and live progress.",
+        "tags": "Swift • SwiftUI • FFmpeg • Apple VideoToolbox",
         "image": "/images/projects/squeeze.webp",
         "links": [
             {
@@ -197,15 +354,10 @@ export const portfolioProjects: PortfolioProject[] = [
         "title": "Keyring",
         "date": "2026",
         "role": "Software work through Achendo",
-        "description": "An offline two-factor authentication app for macOS: time-based codes, QR code import, and an AES-256 encrypted vault locked behind Touch ID or a PIN.",
-        "tags": "Software Development • UI Design",
+        "description": "An offline two-factor authenticator built with Rust and Tauri. It generates time-based codes, imports accounts from QR codes and stores credentials in a local AES-256-GCM vault protected by Touch ID or a PIN.",
+        "tags": "Rust • Tauri • TOTP • Desktop Software",
         "image": "/images/projects/keyring.webp",
-        "links": [
-            {
-                "label": "Source code",
-                "url": "https://github.com/desmondknunoo/keyring"
-            }
-        ]
+        "links": []
     },
     {
         "id": "a-chroma",
@@ -215,12 +367,7 @@ export const portfolioProjects: PortfolioProject[] = [
         "description": "Brand and website for A-Chroma, a colour tool website: a palette generator and a visual gradient editor that can also build a gradient from an uploaded image.",
         "tags": "Branding • Website Design • Web Development",
         "image": "/images/projects/a-chroma.webp",
-        "links": [
-            {
-                "label": "Website",
-                "url": "https://a-chroma.vercel.app"
-            }
-        ]
+        "links": [{"label": "Website", "url": "https://a-chroma.vercel.app"}, {"label": "Source code on GitHub", "url": "https://github.com/desmondknunoo/a-chroma"}]
     },
     {
         "id": "antrak",
