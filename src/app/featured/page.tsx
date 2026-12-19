@@ -100,7 +100,7 @@ export default function FeaturedPage() {
                 <LightboxGallery images={robotics2024Photos} />
             </CollapsibleSection>
             <CollapsibleSection id="robotics-2025" title="Ghana Robotics Competition 2025" summaryDescription="Rising Star Award · Engineers League" className="py-8" contentClassName="mt-6 pb-0">
-                <p className="mb-6 max-w-3xl leading-7 text-ink">I supported Team Ségulla, a group of Lancaster University Ghana computer science students, in entering the 2025 Ghana Robotics Competition. The team reached the overall semifinals in its debut and won the Engineers League Rising Star Award.</p>
+                <p className="mb-6 max-w-3xl leading-7 text-ink">I trained Team Ségulla, a group of Lancaster University Ghana computer science students, for the 2025 Ghana Robotics Competition. The team reached the overall semifinals in its debut and won the Engineers League Rising Star Award.</p>
                 <LightboxGallery
                     images={[{ src: "/images/stories/grc-2025-rising-star.webp", alt: "Lancaster University Ghana students in red shirts with the 2025 Rising Star trophy", fit: "contain" }]}
                     postUrl="https://lancaster.edu.gh/news/lancaster-university-ghana-computer-science-students-shine-at-the-ghana-robotics-competition/"
