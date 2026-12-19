@@ -210,6 +210,11 @@ export const workshopPhotos: StoryImage[] = [
 
 export const labVisitPhotos: StoryImage[] = [
     {
+        src: "/images/stories/css-week-2026-group.webp",
+        alt: "Group photograph from Computer Science Society Week Celebration in February 2026",
+        fit: "contain",
+    },
+    {
         "src": "/images/stories/pictures-8.webp",
         "alt": "Computer Science Society Week Celebration — February 2026",
         "fit": "contain"
