@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { CollapsibleSection } from '@/components/collapsible-section'
+import { PaperPreview } from '@/components/paper-preview'
+import { researchPreviews } from '@/lib/research-previews'
 import { SectionPage } from '@/components/section-page'
 import { pageMetadata } from '@/lib/seo'
 
@@ -166,6 +168,20 @@ export default function PublicationsPage() {
                     </ol>
                 </CollapsibleSection>
             </CollapsibleSection>
+            {researchPreviews.map(({ authors, ...preview }) => (
+                <CollapsibleSection
+                    key={preview.slug}
+                    id={preview.slug}
+                    title={preview.title}
+                    summaryDescription={`Manuscript preview · ${authors} · ${preview.pages} pages`}
+                    initiallyOpen={false}
+                    className="py-8 md:py-10"
+                    summaryClassName="py-0"
+                    contentClassName="pt-5 pb-0"
+                >
+                    <PaperPreview {...preview} />
+                </CollapsibleSection>
+            ))}
         </SectionPage>
     )
 }

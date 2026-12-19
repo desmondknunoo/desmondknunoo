@@ -21,6 +21,36 @@ export default function FeaturedPage() {
             title="Featured"
             description="Programme coverage, event highlights, and recognition from my work in technology and education."
         >
+            <CollapsibleSection
+                id="vtis-2026"
+                title="Presenting STEMBOTIKS at VTIS 2026"
+                summaryDescription="Volta Tech & Innovation Summit · Ho, Ghana · December 2026"
+                className="py-8"
+                summaryClassName="py-0"
+                contentClassName="mt-4 pb-0"
+            >
+                <p className="max-w-3xl leading-7 text-ink">
+                    I presented five free STEMBOTIKS learning tools for children and teens at the Volta Tech &amp; Innovation Summit. Learners can train machine learning models, design parts in 3D, test microcontroller programs in a simulator, follow guided lessons, and build projects with block-based code.
+                </p>
+                <ul aria-label="STEMBOTIKS learning tools" className="mt-4 flex flex-wrap gap-x-6 gap-y-1">
+                    {[
+                        ['Machine learning', 'https://ml.stembotiks.com'],
+                        ['3D design', 'https://cad.stembotiks.com'],
+                        ['Simulator', 'https://sim.stembotiks.com'],
+                        ['Guided lessons', 'https://learn.stembotiks.com'],
+                        ['Block-based coding', 'https://code.stembotiks.com'],
+                    ].map(([label, url]) => (
+                        <li key={url}>
+                            <Link href={url} className="inline-flex min-h-11 items-center gap-2 text-sm underline decoration-ink/40 underline-offset-4 hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                {label} <ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+                            </Link>
+                        </li>
+                    ))}
+                </ul>
+                <ProgrammeCoverageLinks articles={[
+                    { title: 'Read my summit post', publisher: 'LinkedIn', href: 'https://lnkd.in/p/dNyTGWCm' },
+                ]} />
+            </CollapsibleSection>
             {coveredTrainings.map((training) => (
                 <CollapsibleSection
                     key={training.id}

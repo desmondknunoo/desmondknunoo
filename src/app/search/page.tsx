@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { researchPreviews } from "@/lib/research-previews";
 import { portfolioNavLinks } from "@/lib/nav-links";
+import { portfolioProjects } from "@/lib/projects";
 import { workItems } from "@/lib/work";
 import { PortfolioSearch } from "./portfolio-search";
 import { pageMetadata } from '@/lib/seo'
@@ -18,6 +20,9 @@ export default async function SearchPage({ searchParams }: {
     const pages = [
         { href: "/", label: "Home" },
         ...portfolioNavLinks,
+        ...researchPreviews.map((paper) => ({ href: `/publications#${paper.slug}`, label: paper.title })),
+        { href: "/featured#vtis-2026", label: "STEMBOTIKS at the Volta Tech & Innovation Summit (VTIS 2026)" },
+        ...portfolioProjects.map((project) => ({ href: project.id ? `/projects#${project.id}` : "/projects", label: project.title })),
         ...workItems.map((item) => ({ href: `/work/${item.slug}`, label: item.title })),
     ];
 

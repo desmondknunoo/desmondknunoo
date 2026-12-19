@@ -77,7 +77,7 @@ export function LatestRow() {
                                     fill
                                     sizes="(max-width: 640px) 78vw, (max-width: 1024px) 46vw, 30vw"
                                     style={{ objectPosition: item.position ?? "center" }}
-                                    className="object-cover"
+                                    className={item.fit === "contain" ? "object-contain p-8" : "object-cover"}
                                 />
                             </div>
                             <p className="mt-3 text-[17px] leading-snug text-ink underline decoration-transparent underline-offset-[5px] transition-colors group-hover:decoration-accent">

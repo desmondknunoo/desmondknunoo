@@ -5,12 +5,21 @@ export type PortfolioProject = {
     date: string | null
     description: string
     tags: string
-    image: string
+    image?: string
     imageFit?: 'contain' | 'cover'
     links: { label: string; url: string }[]
 }
 
 export const portfolioProjects: PortfolioProject[] = [
+    {
+        id: "lug-cobot-studio",
+        title: "LUG Cobot Studio",
+        date: "2026",
+        role: "Software development",
+        description: "Software for experimenting with a myCobot robotic arm at Lancaster University Ghana. Example workflows use camera-based colour recognition to pick up cubes and sort them into bins.",
+        tags: "Robotics • Computer Vision • Software Development",
+        links: [],
+    },
     {
         "id": "mining-reports",
         "title": "Mining Reports",
@@ -30,7 +39,7 @@ export const portfolioProjects: PortfolioProject[] = [
         "tags": "SOFTWARE • EDUCATION • MICROCONTROLLERS",
         "image": "/logos/innocode.png",
         "imageFit": "contain",
-        "links": []
+        "links": [{"label": "Try block-based coding", "url": "https://code.stembotiks.com"}]
     },
     {
         "id": "innoml",
@@ -40,7 +49,7 @@ export const portfolioProjects: PortfolioProject[] = [
         "description": "Trains image, pose and sound models in the browser so students can teach a computer to recognise things and use the result in their InnoCode projects. An advanced section builds models from text and numbers and explains each result. Everything runs on the student's laptop with TensorFlow.js.",
         "tags": "Software Development • Machine Learning • Education",
         "image": "/images/projects/innoml-mockup.webp",
-        "links": []
+        "links": [{"label": "Try machine learning", "url": "https://ml.stembotiks.com"}]
     },
     {
         "id": "innocode-simulator",
@@ -50,7 +59,7 @@ export const portfolioProjects: PortfolioProject[] = [
         "description": "Runs the programs students build in InnoCode on a simulated Arduino Uno, with InnoKit's motors, sensors, servo and Bluetooth module and a serial monitor, so a lesson works without the hardware.",
         "tags": "Software Development • Education • Microcontrollers",
         "image": "/images/projects/innocode-simulator-mockup.webp",
-        "links": []
+        "links": [{"label": "Open the simulator", "url": "https://sim.stembotiks.com"}]
     },
     {
         "id": "innocontrol",

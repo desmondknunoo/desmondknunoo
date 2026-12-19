@@ -20,7 +20,7 @@ export function projectsJsonLd() {
                     '@type': 'CreativeWork',
                     name: project.title,
                     description: project.description,
-                    image: absoluteUrl(project.image),
+                    ...(project.image && { image: absoluteUrl(project.image) }),
                     url: absoluteUrl(`/projects${project.id ? `#${project.id}` : ''}`),
                     keywords: project.tags.split('•').map((tag) => tag.trim()).filter(Boolean).join(', '),
                     creator: { '@id': `${siteUrl}/#person` },

@@ -54,9 +54,11 @@ function ProjectEntry({ project }: { project: PortfolioProject }) {
                         className="border-b border-rule py-8"
                         summaryClassName="py-0"
                         titleClassName="text-2xl font-semibold text-ink"
-                        contentClassName="mt-6 grid gap-6 pb-0 md:grid-cols-[minmax(0,1fr)_minmax(18rem,0.8fr)] md:items-center md:gap-12"
+                        contentClassName={project.image
+                            ? "mt-6 grid gap-6 pb-0 md:grid-cols-[minmax(0,1fr)_minmax(18rem,0.8fr)] md:items-center md:gap-12"
+                            : "mt-6 max-w-3xl pb-0"}
                     >
-                        <div className="relative aspect-video overflow-hidden bg-paper-raised">
+                        {project.image && <div className="relative aspect-video overflow-hidden bg-paper-raised">
                             <Image
                                 src={project.image}
                                 alt={project.title}
@@ -64,7 +66,7 @@ function ProjectEntry({ project }: { project: PortfolioProject }) {
                                 sizes="(max-width: 768px) 100vw, 40vw"
                                 className={project.imageFit === 'contain' ? 'object-contain p-10' : 'object-cover'}
                             />
-                        </div>
+                        </div>}
                         <div>
                             <p className="text-sm text-ink-muted">{project.tags}</p>
                             <p className="mt-3 text-sm font-medium text-ink">{[project.role, project.date ?? "Date unavailable"].filter(Boolean).join(" · ")}</p>
