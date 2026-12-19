@@ -223,10 +223,6 @@ export const labVisitPhotos: StoryImage[] = [
 
 export const etcVisitPhotos: StoryImage[] = [
     {
-        "src": "/images/stories/etc-school-visit.webp",
-        "alt": "School visit — students touring the ETC"
-    },
-    {
         "src": "/images/stories/etc-robot-demonstration.webp",
         "alt": "ETC visit — a robotics demonstration"
     },
