@@ -180,12 +180,12 @@ export default function SocialMediaPage() {
 
                 {[
                     { id: 'workshops', title: 'Workshops and presentations', photos: workshopPhotos },
-                    { id: 'lab-visits', title: 'Technology lab visits', photos: labVisitPhotos },
+                    { id: 'lab-visits', title: 'Computer Science Society Week Celebration 2026', date: 'February 2026', photos: labVisitPhotos },
                     { id: 'bootcamp-visits', title: 'Bootcamp visits', photos: bootcampVisitPhotos },
                     { id: 'etc-visits', title: 'School visits and demonstrations at the ETC', photos: etcVisitPhotos },
                 ].map((story) => (
                     <div key={story.id} id={story.id} className="scroll-mt-8">
-                        <CollapsibleSection title={story.title} summaryDescription="Dates unavailable" className="py-10" contentClassName="mt-6 pb-0">
+                        <CollapsibleSection title={story.title} summaryDescription={story.date ?? "Dates unavailable"} className="py-10" contentClassName="mt-6 pb-0">
                             <LightboxGallery images={story.photos} />
                         </CollapsibleSection>
                     </div>

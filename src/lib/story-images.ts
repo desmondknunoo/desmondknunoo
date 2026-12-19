@@ -211,11 +211,11 @@ export const workshopPhotos: StoryImage[] = [
 export const labVisitPhotos: StoryImage[] = [
     {
         "src": "/images/stories/pictures-8.webp",
-        "alt": "Technology lab — visit"
+        "alt": "Computer Science Society Week Celebration — February 2026"
     },
     {
         "src": "/images/stories/pictures-9.webp",
-        "alt": "Technology lab — collaboration"
+        "alt": "Participants at the February 2026 Computer Science Society Week Celebration"
     }
 ]
 
