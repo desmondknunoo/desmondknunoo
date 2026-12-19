@@ -1,3 +1,4 @@
+import { researchProfiles } from '@/lib/research-profiles'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
@@ -6,7 +7,7 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
     title: 'Contact',
-    description: "Contact Desmond Kwame Nunoo, a software engineer and STEM educator in Accra, Ghana, by email, LinkedIn, X or GitHub.",
+    description: "Contact Desmond Kwame Nunoo, a software engineer and STEM educator in Accra, Ghana, by email or through his professional and research profiles.",
     path: '/contact',
 })
 
@@ -15,6 +16,7 @@ const contactLinks = [
     { label: 'LinkedIn', value: 'linkedin.com/in/desmondknunoo', href: 'https://linkedin.com/in/desmondknunoo' },
     { label: 'X', value: 'x.com/desmondknunoo', href: 'https://x.com/desmondknunoo' },
     { label: 'GitHub', value: 'github.com/desmondknunoo', href: 'https://github.com/desmondknunoo' },
+    ...researchProfiles,
 ]
 
 export default function ContactPage() {

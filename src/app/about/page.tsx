@@ -1,3 +1,4 @@
+import { researchProfiles } from '@/lib/research-profiles'
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Mail } from "lucide-react";
@@ -413,6 +414,23 @@ export default function AboutPage() {
                             <Mail className="h-4 w-4" />
                             Get in touch
                         </Link>
+                        <nav aria-label="Research profiles" className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                            {researchProfiles.map((profile) => (
+                                <Link
+                                    key={profile.label}
+                                    href={profile.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex min-h-11 items-center gap-1.5 text-sm text-ink underline decoration-ink/40 underline-offset-4 hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                                >
+                                    {profile.label}
+                                    <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                                </Link>
+                            ))}
+                            <Link href="/publications" className="inline-flex min-h-11 items-center text-sm text-ink underline decoration-ink/40 underline-offset-4 hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                Publications
+                            </Link>
+                        </nav>
                     </div>
                 </CollapsibleSection>
 
