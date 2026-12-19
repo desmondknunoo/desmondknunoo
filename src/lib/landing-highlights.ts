@@ -3,8 +3,8 @@ export const landingHighlights = [
         title: "Presenting STEMBOTIKS at VTIS 2026",
         date: "Dec 2026",
         link: "/featured#vtis-2026",
-        thumbnail: "/logos/stembotiks.png",
-        fit: "contain",
+        thumbnail: "/images/stories/vtis-2026-stembotiks.webp",
+        position: "center 35%",
     },
     {
         "title": "Teaching the Weekend Programme",

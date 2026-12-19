@@ -32,6 +32,9 @@ export default function FeaturedPage() {
                 <p className="max-w-3xl leading-7 text-ink">
                     I presented five free STEMBOTIKS learning tools for children and teens at the Volta Tech &amp; Innovation Summit. Learners can train machine learning models, design parts in 3D, test microcontroller programs in a simulator, follow guided lessons, and build projects with block-based code.
                 </p>
+                <div className="mt-6">
+                    <LightboxGallery images={[{ src: '/images/stories/vtis-2026-stembotiks.webp', alt: 'Desmond Kwame Nunoo presenting STEMBOTIKS on stage at VTIS 2026' }]} />
+                </div>
                 <ul aria-label="STEMBOTIKS learning tools" className="mt-4 flex flex-wrap gap-x-6 gap-y-1">
                     {[
                         ['Machine learning', 'https://ml.stembotiks.com'],
