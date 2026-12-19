@@ -98,6 +98,13 @@ export const landingHighlights = [
         "position": "center"
     },
     {
+        title: "Ghana Robotics Competition — Rising Star Award",
+        date: "2025",
+        link: "/featured#robotics-2025",
+        thumbnail: "/images/stories/grc-2025-rising-star.webp",
+        position: "center 35%",
+    },
+    {
         "title": "Robotics Competition — second place",
         "date": "2026",
         "link": "/featured#robotics-2026",

@@ -99,6 +99,14 @@ export default function FeaturedPage() {
                 <p className="mb-6 max-w-3xl leading-7 text-ink">My team, Cyber Squad, won first place in the Stars League at the 2024 Ghana Robotics Competition.</p>
                 <LightboxGallery images={robotics2024Photos} />
             </CollapsibleSection>
+            <CollapsibleSection id="robotics-2025" title="Ghana Robotics Competition 2025" summaryDescription="Rising Star Award · Engineers League" className="py-8" contentClassName="mt-6 pb-0">
+                <p className="mb-6 max-w-3xl leading-7 text-ink">I supported Team Ségulla, a group of Lancaster University Ghana computer science students, in entering the 2025 Ghana Robotics Competition. The team reached the overall semifinals in its debut and won the Engineers League Rising Star Award.</p>
+                <LightboxGallery
+                    images={[{ src: "/images/stories/grc-2025-rising-star.webp", alt: "Lancaster University Ghana students in red shirts with the 2025 Rising Star trophy", fit: "contain" }]}
+                    postUrl="https://lancaster.edu.gh/news/lancaster-university-ghana-computer-science-students-shine-at-the-ghana-robotics-competition/"
+                    sourceLabel="Read Lancaster University Ghana’s coverage"
+                />
+            </CollapsibleSection>
             <CollapsibleSection id="robotics-2026" title="Robotics Competition 2026" summaryDescription="2nd place" className="py-8" contentClassName="mt-6 pb-0">
                 <p className="mb-6 max-w-3xl leading-7 text-ink">My team finished in second place in 2026.</p>
                 <LightboxGallery images={robotics2026Photos} postUrl="https://www.instagram.com/xploreleague/p/Dg7cb7ujcAk/?img_index=1" sourceLabel="Photo source: Xplore League" />
