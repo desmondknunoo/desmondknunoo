@@ -1,4 +1,4 @@
-import { googleVisitPhotos, galaxyPhotos, workshopPhotos, labVisitPhotos, bootcampVisitPhotos, etcVisitPhotos } from '@/lib/story-images';
+import { googleVisitPhotos, galaxyPhotos, workshopPhotos, labVisitPhotos, etcVisitPhotos } from '@/lib/story-images';
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -181,7 +181,6 @@ export default function SocialMediaPage() {
                 {[
                     { id: 'workshops', title: 'Workshops and presentations', photos: workshopPhotos },
                     { id: 'lab-visits', title: 'Computer Science Society Week Celebration 2026', date: 'February 2026', photos: labVisitPhotos },
-                    { id: 'bootcamp-visits', title: 'Bootcamp visits', photos: bootcampVisitPhotos },
                     { id: 'etc-visits', title: 'School visits and demonstrations at the ETC', photos: etcVisitPhotos },
                 ].map((story) => (
                     <div key={story.id} id={story.id} className="scroll-mt-8">
