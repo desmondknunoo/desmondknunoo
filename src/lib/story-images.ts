@@ -157,7 +157,7 @@ export const robotics2024Photos: StoryImage[] = [
 ]
 
 export const robotics2026Photos: StoryImage[] = [
-    { src: "/images/stories/grc-2026-xplore-league.webp", alt: "The blue-shirt team at the 2026 Ghana Robotics Competition, photographed by Xplore League", fit: "contain" },
+    { src: "/images/stories/grc-2026-team.webp", alt: "The blue-shirt team at the 2026 Ghana Robotics Competition, photographed by Xplore League", fit: "contain" },
     { src: "/images/stories/pictures-14.webp", alt: "The 2026 robotics team in blue shirts with their medals and trophies", fit: "contain" },
     { src: "/images/stories/pictures-15.webp", alt: "The 2026 robotics team celebrating with their awards", fit: "contain" },
 ]
