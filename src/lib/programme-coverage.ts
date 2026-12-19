@@ -31,6 +31,10 @@ export const coveredTrainings: CoveredTraining[] = [
             date: '8 September 2026',
             dateTime: '2026-09-08',
             href: 'https://lancaster.edu.gh/news/lancaster-university-ghana-and-stanbic-bank-ghana-celebrate-young-innovators-at-second-emerging-technologies-bootcamp/',
+        }, {
+            title: 'Lancaster University Ghana and Stanbic Bank Ghana Launch 2026 Emerging Technologies Bootcamp to Empower Future Technology Leaders',
+            publisher: 'Lancaster University Ghana',
+            href: 'https://lancaster.edu.gh/news/lancaster-university-ghana-and-stanbic-bank-ghana-launch-2026-emerging-technologies-bootcamp-to-empower-future-technology-leaders/',
         }],
     },
     {
