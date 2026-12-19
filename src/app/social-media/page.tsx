@@ -1,4 +1,4 @@
-import { googleVisitPhotos, galaxyPhotos, workshopPhotos, labVisitPhotos, etcVisitPhotos } from '@/lib/story-images';
+import { googleVisitPhotos, galaxyPhotos, workshopPhotos, societyWeek2025Photos, labVisitPhotos, etcVisitPhotos } from '@/lib/story-images';
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -180,6 +180,7 @@ export default function SocialMediaPage() {
 
                 {[
                     { id: 'workshops', title: 'Workshops and presentations', photos: workshopPhotos },
+                    { id: 'computer-science-society-week-2025', title: 'Computer Science Society Week Celebration 2025', date: '2025', photos: societyWeek2025Photos },
                     { id: 'lab-visits', title: 'Computer Science Society Week Celebration 2026', date: 'February 2026', photos: labVisitPhotos },
                     { id: 'etc-visits', title: 'School visits and demonstrations at the ETC', photos: etcVisitPhotos },
                 ].map((story) => (

@@ -195,10 +195,6 @@ export const workshopPhotos: StoryImage[] = [
         "alt": "Workshop / cohort group"
     },
     {
-        "src": "/images/stories/etc-3.webp",
-        "alt": "ETC — presentation in progress"
-    },
-    {
         "src": "/images/stories/etc-12.webp",
         "alt": "Workshop — individual guidance"
     },
@@ -206,6 +202,14 @@ export const workshopPhotos: StoryImage[] = [
         "src": "/images/stories/workshop-guidance.webp",
         "alt": "Workshop — guidance during laptop-based activities"
     }
+]
+
+export const societyWeek2025Photos: StoryImage[] = [
+    {
+        src: "/images/stories/etc-3.webp",
+        alt: "Speaker presenting at the 2025 Computer Science Society Week Celebration",
+        fit: "contain",
+    },
 ]
 
 export const labVisitPhotos: StoryImage[] = [
